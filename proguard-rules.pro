@@ -1,0 +1,5 @@
+-keepattributes Signature
+-keepattributes *Annotation*
+-keep class com.mohammedyousuf.aahix.model.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
